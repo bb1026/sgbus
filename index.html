@@ -837,7 +837,7 @@
         <div id="updateProgressWrap" style="display:none;"><progress id="updateProgress" max="100" value="0"></progress> <span id="updateStatus"></span></div>
         <p style="margin:10px 0 0;"><button id="updateDataBtn" class="primary-btn">更新本地数据</button></p>
       </div>
-      <div class="settings-block">
+      <div class="settings-block" id="macClientBlock" style="display:none;">
         <h4>macOS 客户端</h4>
         <p class="settings-text">Mac 原生客户端，支持地图、换乘规划和收藏同步，只适用 Apple 芯片（arm64）。</p>
         <p style="margin:10px 0 0; display:flex; gap:8px; flex-wrap:wrap;">
@@ -2044,7 +2044,7 @@
       (async function () {
           // 注册 Service Worker（离线缓存 + PWA）；发现新版本时弹横幅，用户确认后切换并刷新
           // APP_VERSION 是当前页面的版本号，和 sw.js 里的 CACHE 号保持一致（部署改版时一起改）
-          const APP_VERSION = 21;
+          const APP_VERSION = 22;
           if ('serviceWorker' in navigator) {
               let updateWaitingWorker = null;
               let updateConfirmed = false;

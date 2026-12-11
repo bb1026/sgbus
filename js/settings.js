@@ -265,3 +265,16 @@ function initSettings() {
 if (typeof module !== 'undefined') {
     module.exports = { getAppearance, getAutoRefresh, getRefreshInterval, getSearchHistoryLimit, getSilentUpdate, applyAppearance, formatUpdateTime };
 }
+
+// macOS 客户端入口：只在 Mac 桌面浏览器显示（iPad 桌面模式的 UA 也是 Macintosh，用触点数排除）
+(function showMacClientBlock() {
+    const block = document.getElementById('macClientBlock');
+    if (!block) return;
+    const ua = navigator.userAgent || '';
+    // iPhone/iPad 的 UA 里也带 "like Mac OS X"，必须先排除移动端
+    const isMobile = /iPhone|iPad|iPod|Android|Mobile|Windows Phone/i.test(ua);
+    const looksMac = /Macintosh|Mac OS X/i.test(ua);
+    const touchPoints = navigator.maxTouchPoints || 0;
+    const isMacDesktop = !isMobile && looksMac && touchPoints === 0;
+    block.style.display = isMacDesktop ? '' : 'none';
+})();
