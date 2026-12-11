@@ -627,6 +627,7 @@
       .settings-text { font-size: 14px; color: #33475b; margin: 6px 0; }
       .settings-toggle { display: flex; align-items: center; gap: 8px; font-size: 15px; margin-bottom: 10px; cursor: pointer; }
       .primary-btn { padding: 9px 16px; border: none; background: #007bff; color: #fff; border-radius: 9px; font-size: 14px; font-weight: 600; cursor: pointer; }
+      .primary-btn.btn-link { display: inline-block; text-decoration: none; line-height: 1.2; }
       .primary-btn:disabled { opacity: .5; cursor: default; }
       #updateProgress { width: 100%; margin-top: 8px; }
       #updateStatus { font-size: 13px; color: #5b6b7a; }
@@ -835,6 +836,15 @@
         <p class="settings-text" id="localDataUpdated">上次更新：…</p>
         <div id="updateProgressWrap" style="display:none;"><progress id="updateProgress" max="100" value="0"></progress> <span id="updateStatus"></span></div>
         <p style="margin:10px 0 0;"><button id="updateDataBtn" class="primary-btn">更新本地数据</button></p>
+      </div>
+      <div class="settings-block">
+        <h4>macOS 客户端</h4>
+        <p class="settings-text">Mac 原生客户端，支持地图、换乘规划和收藏同步，只适用 Apple 芯片（arm64）。</p>
+        <p style="margin:10px 0 0; display:flex; gap:8px; flex-wrap:wrap;">
+          <a class="primary-btn btn-link" href="https://github.com/bb1026/sgbus/raw/main/mac-app/SGBus-1.0-arm64.zip">下载 Mac 版 v1.0</a>
+          <a class="primary-btn btn-link" href="https://github.com/bb1026/sgbus/tree/main/mac-app" target="_blank" rel="noopener">查看说明</a>
+        </p>
+        <p class="settings-hint">首次打开请右键 → 打开；提示「无法验证开发者」时到系统设置里的隐私与安全性点「仍要打开」。</p>
       </div>
       <div class="settings-block">
         <h4>关于</h4>
@@ -2034,7 +2044,7 @@
       (async function () {
           // 注册 Service Worker（离线缓存 + PWA）；发现新版本时弹横幅，用户确认后切换并刷新
           // APP_VERSION 是当前页面的版本号，和 sw.js 里的 CACHE 号保持一致（部署改版时一起改）
-          const APP_VERSION = 20;
+          const APP_VERSION = 21;
           if ('serviceWorker' in navigator) {
               let updateWaitingWorker = null;
               let updateConfirmed = false;
