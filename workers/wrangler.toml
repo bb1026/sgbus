@@ -3,6 +3,8 @@ main = "bus-arrival-worker.js"
 type = "modules"
 account_id = "4796a78c1804791b739f97bb336bab79"
 compatibility_date = "2025-09-26"
+workers_dev = false
+routes = ["busapi.0515364.xyz/*"]
 
 [env.production]
 workers_dev = false
