@@ -1130,8 +1130,8 @@
     "BusStopCode": "06131",
     "RoadName": "Zion Rd",
     "Description": "Aft Blk 87",
-    "Latitude": 1.29152472200833,
-    "Longitude": 103.83222750001508
+    "Latitude": 1.291722,
+    "Longitude": 103.832065
   },
   {
     "BusStopCode": "06141",
@@ -2866,8 +2866,8 @@
     "BusStopCode": "11481",
     "RoadName": "Margaret Dr",
     "Description": "Queenstown Lib",
-    "Latitude": 1.29811518922625,
-    "Longitude": 103.8060054035445
+    "Latitude": 1.298159,
+    "Longitude": 103.805899
   },
   {
     "BusStopCode": "11489",
@@ -4791,8 +4791,8 @@
     "BusStopCode": "17171",
     "RoadName": "C'wealth Ave West",
     "Description": "Clementi Stn Exit A/Mall",
-    "Latitude": 1.315334,
-    "Longitude": 103.764861
+    "Latitude": 1.315024,
+    "Longitude": 103.765031
   },
   {
     "BusStopCode": "17179",
@@ -5855,15 +5855,15 @@
     "BusStopCode": "20291",
     "RoadName": "West Coast Rd",
     "Description": "Opp Blk 501",
-    "Latitude": 1.31095062259154,
-    "Longitude": 103.75771430804498
+    "Latitude": 1.309704,
+    "Longitude": 103.758284
   },
   {
     "BusStopCode": "20299",
     "RoadName": "West Coast Rd",
     "Description": "Blk 501",
-    "Latitude": 1.3109280417106,
-    "Longitude": 103.75857544044081
+    "Latitude": 1.310008,
+    "Longitude": 103.758322
   },
   {
     "BusStopCode": "20309",
@@ -7514,8 +7514,8 @@
     "BusStopCode": "22599",
     "RoadName": "Jurong West St 64",
     "Description": "Blk 678D",
-    "Latitude": 1.3443565,
-    "Longitude": 103.703433
+    "Latitude": 1.344370001,
+    "Longitude": 103.7034277
   },
   {
     "BusStopCode": "22609",
@@ -9954,6 +9954,13 @@
     "Longitude": 103.70082305601869
   },
   {
+    "BusStopCode": "27111",
+    "RoadName": "Nanyang Dr",
+    "Description": "Sch of Biological Sci",
+    "Latitude": 1.3445425,
+    "Longitude": 103.67871
+  },
+  {
     "BusStopCode": "27121",
     "RoadName": "Jln Bahar",
     "Description": "Bef Nanyang Ave",
@@ -10076,8 +10083,8 @@
     "BusStopCode": "27231",
     "RoadName": "Nanyang Dr",
     "Description": "Wee Kim Wee Sch of C&I",
-    "Latitude": 1.34207972361937,
-    "Longitude": 103.67922271593845
+    "Latitude": 1.3422795,
+    "Longitude": 103.679184
   },
   {
     "BusStopCode": "27241",
@@ -17125,8 +17132,8 @@
     "BusStopCode": "46809",
     "RoadName": "Woodlands Ave 6",
     "Description": "Opp W'lands Mart",
-    "Latitude": 1.44649662319346,
-    "Longitude": 103.79808713932866
+    "Latitude": 1.4463935,
+    "Longitude": 103.798295
   },
   {
     "BusStopCode": "46811",
@@ -17321,8 +17328,8 @@
     "BusStopCode": "47011",
     "RoadName": "Admiralty Rd",
     "Description": "Bef W'lands Waterfront Pk",
-    "Latitude": 1.45076766255392,
-    "Longitude": 103.77863124035153
+    "Latitude": 1.4506855,
+    "Longitude": 103.7786115
   },
   {
     "BusStopCode": "47019",
@@ -17335,22 +17342,22 @@
     "BusStopCode": "47021",
     "RoadName": "Admiralty Rd West",
     "Description": "Khalsa Cres Drug Rehab Ctr",
-    "Latitude": 1.4511345744486,
-    "Longitude": 103.78327492635378
+    "Latitude": 1.451268667,
+    "Longitude": 103.782476
   },
   {
     "BusStopCode": "47029",
     "RoadName": "Admiralty Rd West",
     "Description": "Opp Khalsa Cres Drug Rehab Ctr",
-    "Latitude": 1.45096550351717,
-    "Longitude": 103.78252315836185
+    "Latitude": 1.450986,
+    "Longitude": 103.782618
   },
   {
     "BusStopCode": "47031",
     "RoadName": "Admiralty Rd West",
     "Description": "Bef Keramat Rd",
-    "Latitude": 1.45176361051626,
-    "Longitude": 103.78814404102567
+    "Latitude": 1.4518775,
+    "Longitude": 103.788838
   },
   {
     "BusStopCode": "47039",
@@ -20765,8 +20772,8 @@
     "BusStopCode": "54531",
     "RoadName": "Bishan Rd",
     "Description": "Opp Bishan Pk",
-    "Latitude": 1.35839974282084,
-    "Longitude": 103.85132688003488
+    "Latitude": 1.358387942,
+    "Longitude": 103.8512988
   },
   {
     "BusStopCode": "54539",
@@ -21948,15 +21955,15 @@
     "BusStopCode": "58181",
     "RoadName": "Admiralty Rd West",
     "Description": "Police Drv Circuit",
-    "Latitude": 1.45964275024639,
-    "Longitude": 103.82625715308492
+    "Latitude": 1.459646,
+    "Longitude": 103.826303
   },
   {
     "BusStopCode": "58189",
     "RoadName": "Admiralty Rd West",
     "Description": "Opp Police Drv Circuit",
-    "Latitude": 1.45915444426655,
-    "Longitude": 103.82601182603965
+    "Latitude": 1.459139,
+    "Longitude": 103.826011
   },
   {
     "BusStopCode": "58191",
@@ -22942,8 +22949,8 @@
     "BusStopCode": "59321",
     "RoadName": "Yishun Ring Rd",
     "Description": "Blk 794",
-    "Latitude": 1.42004673882783,
-    "Longitude": 103.831802328761
+    "Latitude": 1.42002,
+    "Longitude": 103.831799
   },
   {
     "BusStopCode": "59329",
@@ -24062,8 +24069,8 @@
     "BusStopCode": "62081",
     "RoadName": "Bartley Rd",
     "Description": "Opp Bartley Chr Ch",
-    "Latitude": 1.3437705,
-    "Longitude": 103.8778975
+    "Latitude": 1.343520351,
+    "Longitude": 103.8781303
   },
   {
     "BusStopCode": "62089",
@@ -26467,6 +26474,20 @@
     "Longitude": 103.886047
   },
   {
+    "BusStopCode": "65901",
+    "RoadName": "Sumang Lane",
+    "Description": "Blk 229A",
+    "Latitude": 1.40262,
+    "Longitude": 103.8919
+  },
+  {
+    "BusStopCode": "65909",
+    "RoadName": "Sumang Lane",
+    "Description": "Blk 231B",
+    "Latitude": 1.402581,
+    "Longitude": 103.8915
+  },
+  {
     "BusStopCode": "66009",
     "RoadName": "S'goon Ave 2",
     "Description": "Serangoon Int",
@@ -27821,8 +27842,8 @@
     "BusStopCode": "67471",
     "RoadName": "Sengkang West Ave",
     "Description": "Layar Stn Exit B",
-    "Latitude": 1.39218567915754,
-    "Longitude": 103.88018144124133
+    "Latitude": 1.392223,
+    "Longitude": 103.88005
   },
   {
     "BusStopCode": "67479",
@@ -30362,8 +30383,8 @@
     "BusStopCode": "76059",
     "RoadName": "Tampines Ave 5",
     "Description": "Opp Our Tampines Hub",
-    "Latitude": 1.35296163572491,
-    "Longitude": 103.94165154852797
+    "Latitude": 1.352893,
+    "Longitude": 103.941624
   },
   {
     "BusStopCode": "76061",
@@ -33764,8 +33785,8 @@
     "BusStopCode": "84611",
     "RoadName": "Bedok Reservoir Rd",
     "Description": "Opp Waterfront Isle",
-    "Latitude": 1.33922469822607,
-    "Longitude": 103.92795482353951
+    "Latitude": 1.339212,
+    "Longitude": 103.927892
   },
   {
     "BusStopCode": "84619",
@@ -34876,42 +34897,42 @@
   {
     "BusStopCode": "94051",
     "RoadName": "Upp East Coast Rd",
-    "Description": "Opp Temasek Sec Sch",
+    "Description": "Bedok Sth Stn Exit 5",
     "Latitude": 1.31710244970995,
     "Longitude": 103.94737959133388
   },
   {
     "BusStopCode": "94059",
     "RoadName": "Upp East Coast Rd",
-    "Description": "Temasek Sec Sch",
+    "Description": "Bedok Sth Stn Exit 4",
     "Latitude": 1.31707137658578,
     "Longitude": 103.94798092494041
   },
   {
     "BusStopCode": "94061",
     "RoadName": "Upp East Coast Rd",
-    "Description": "Kew Green Condo",
+    "Description": "Bedok Sth Stn Exit 1",
     "Latitude": 1.318036,
     "Longitude": 103.950595
   },
   {
     "BusStopCode": "94069",
     "RoadName": "Upp East Coast Rd",
-    "Description": "Opp Kew Green Condo",
+    "Description": "Opp Bedok Sth Stn Exit 1",
     "Latitude": 1.317869,
     "Longitude": 103.950869
   },
   {
     "BusStopCode": "94071",
     "RoadName": "Upp East Coast Rd",
-    "Description": "Opp Bedok Camp 2",
+    "Description": "Sungei Bedok Stn Exit 2",
     "Latitude": 1.319835,
     "Longitude": 103.955091
   },
   {
     "BusStopCode": "94079",
     "RoadName": "Upp East Coast Rd",
-    "Description": "Bedok Camp 2",
+    "Description": "Sungei Bedok Stn Exit 1",
     "Latitude": 1.319473,
     "Longitude": 103.955231
   },
@@ -35471,7 +35492,7 @@
   {
     "BusStopCode": "96239",
     "RoadName": "Xilin Ave",
-    "Description": "CEVA Freight",
+    "Description": "Bef Xilin Stn Exit 2",
     "Latitude": 1.330074,
     "Longitude": 103.961953
   },
@@ -35485,7 +35506,7 @@
   {
     "BusStopCode": "96249",
     "RoadName": "Xilin Ave",
-    "Description": "Builders Ctr",
+    "Description": "Xilin Stn Exit 3",
     "Latitude": 1.32832448,
     "Longitude": 103.96631
   },
@@ -35520,7 +35541,7 @@
   {
     "BusStopCode": "96271",
     "RoadName": "Xilin Ave",
-    "Description": "Opp Global Logistics Ctr",
+    "Description": "Xilin Stn Exit 1",
     "Latitude": 1.329199,
     "Longitude": 103.963504
   },
